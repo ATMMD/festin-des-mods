@@ -4,7 +4,12 @@ Grand modpack **Minecraft 1.21.1 (NeoForge)**, entièrement en français : techn
 cuisine, et un livre de quêtes original écrit en français.
 
 ## Télécharger
-Dernière version : onglet **[Releases](../../releases)**, fichier `FestinDesMods-<version>.zip`.
+Dernière version : onglet **[Releases](../../releases)**.
+
+> **Prendre le fichier `FestinDesMods-0.1.0.zip`** (environ 4 Mo).
+> **PAS** « Source code (zip) » ni « Source code (tar.gz) » : GitHub les ajoute tout seul, ils ne contiennent pas le modpack
+> (CurseForge affiche alors « Modpack archive is missing manifest.json »).
+> Ne pas décompresser le zip : CurseForge l'importe tel quel.
 
 ## Installer (CurseForge)
 1. Ouvrir l'application CurseForge, Minecraft.
